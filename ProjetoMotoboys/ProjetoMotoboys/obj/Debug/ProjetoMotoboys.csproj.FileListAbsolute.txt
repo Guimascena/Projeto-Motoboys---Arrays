@@ -1,0 +1,7 @@
+C:\Users\Guilherme Mascena\source\repos\ProjetoMotoboys\ProjetoMotoboys\bin\Debug\ProjetoMotoboys.exe.config
+C:\Users\Guilherme Mascena\source\repos\ProjetoMotoboys\ProjetoMotoboys\bin\Debug\ProjetoMotoboys.exe
+C:\Users\Guilherme Mascena\source\repos\ProjetoMotoboys\ProjetoMotoboys\bin\Debug\ProjetoMotoboys.pdb
+C:\Users\Guilherme Mascena\source\repos\ProjetoMotoboys\ProjetoMotoboys\obj\Debug\ProjetoMotoboys.csproj.AssemblyReference.cache
+C:\Users\Guilherme Mascena\source\repos\ProjetoMotoboys\ProjetoMotoboys\obj\Debug\ProjetoMotoboys.csproj.CoreCompileInputs.cache
+C:\Users\Guilherme Mascena\source\repos\ProjetoMotoboys\ProjetoMotoboys\obj\Debug\ProjetoMotoboys.exe
+C:\Users\Guilherme Mascena\source\repos\ProjetoMotoboys\ProjetoMotoboys\obj\Debug\ProjetoMotoboys.pdb
